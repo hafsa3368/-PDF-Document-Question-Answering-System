@@ -97,6 +97,7 @@ pdf-document-qa-rag/
 - [ ] Support more formats (Excel, HTML, CSV)
 - [ ] Add conversation memory for multi-turn QA
 - [ ] Deploy on Hugging Face Spaces
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/https://colab.research.google.com/drive/1eDmaZcW0Cdz9dl3m9rPGCDhTvBxqa2sS?authuser=2)
 
 ---
 
